@@ -1,3 +1,8 @@
 # wwwpeql
 
-Sitio estático de https://www.putoelquelee.com.ar, publicado con GitHub Pages: una sola línea que se escribe como máquina de escribir en el centro de la pantalla.
+Sitio estático de https://www.putoelquelee.com.ar, publicado con GitHub Pages. Todo está en `index.html`, sin librerías.
+
+- Al entrar salen papelitos de colores desde las esquinas de abajo y cae una lluvia desde arriba.
+- "Puto el que lee" aparece palabra por palabra, cada una con rebote, en su color y con su propia explosión de papelitos. Después se quedan meciéndose.
+- Tocar o hacer clic en cualquier parte tira más papelitos (con el teclado: espacio o Enter).
+- Si el sistema tiene activado "reducir movimiento", se ve una versión suave: las palabras aparecen sin rebotar y cae una lluvia liviana. Agregando `?fiesta` a la dirección se fuerza la versión completa.
