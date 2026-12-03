@@ -22,7 +22,7 @@ Los SVG se generan con la tipografía Bagel Fat One convertida a trazos, así qu
 
 ## BIMI
 
-**Pendiente (02/12/2026):** cargar en Cloudflare los dos registros DNS de abajo. El logo ya está publicado.
+**Activo desde el 02/12/2026:** los dos registros de abajo están cargados en Cloudflare (cuenta Magarinos Sites).
 
 El archivo `marca/bimi.svg` se publica en https://www.putoelquelee.com.ar/marca/bimi.svg. Para que se use hacen falta dos registros DNS:
 
@@ -31,4 +31,4 @@ El archivo `marca/bimi.svg` se publica en https://www.putoelquelee.com.ar/marca/
 | `_dmarc` | TXT | `v=DMARC1; p=reject; adkim=s; aspf=s` |
 | `default._bimi` | TXT | `v=BIMI1; l=https://www.putoelquelee.com.ar/marca/bimi.svg;` |
 
-BIMI solo aparece en los mails que **salen** de `@putoelquelee.com.ar`. Hoy el dominio solo recibe correo (Cloudflare Email Routing). Si algún día se envía correo desde el dominio, el servicio de envío tiene que estar en el SPF y firmar con DKIM del dominio, y recién ahí conviene revisar el DMARC. Gmail y Apple Mail además exigen un certificado de marca (VMC o CMC); Yahoo y otros lo muestran sin certificado.
+BIMI solo aparece en los mails que **salen** de `@putoelquelee.com.ar`. Hoy el dominio solo recibe correo con Cloudflare Email Routing: `lee@` y `leido@` se reenvían a una casilla de Gmail, y el resto de las direcciones se descarta. Si algún día se envía correo desde el dominio, el servicio de envío tiene que estar en el SPF y firmar con DKIM del dominio, y recién ahí conviene revisar el DMARC. Gmail y Apple Mail además exigen un certificado de marca (VMC o CMC); Yahoo y otros lo muestran sin certificado.
