@@ -22,6 +22,8 @@ Los SVG se generan con la tipografía Bagel Fat One convertida a trazos, así qu
 
 ## BIMI
 
+**Pendiente (02/12/2026):** cargar en Cloudflare los dos registros DNS de abajo. El logo ya está publicado.
+
 El archivo `marca/bimi.svg` se publica en https://www.putoelquelee.com.ar/marca/bimi.svg. Para que se use hacen falta dos registros DNS:
 
 | Nombre | Tipo | Valor |
